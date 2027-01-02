@@ -1,1 +1,3 @@
 Compression/unet_baseline.pth
+Compression/unet_30_pruned_before_finetuning.pth
+Compression/unet_30_pruned_finetuned.pth
